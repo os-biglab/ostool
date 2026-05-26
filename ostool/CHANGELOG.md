@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.20.1](https://github.com/drivercraft/ostool/compare/ostool-v0.20.0...ostool-v0.20.1) - 2026-05-26
+
+### Other
+
+- *(tool)* 拆分构建与运行产物边界 ([#111](https://github.com/drivercraft/ostool/pull/111))
+
 ## [0.20.0](https://github.com/drivercraft/ostool/compare/ostool-v0.19.0...ostool-v0.20.0) - 2026-05-22
 
 ### Other
